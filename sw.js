@@ -1,5 +1,5 @@
 /* Service worker: guarda o app para funcionar offline. Aumente a versão ao publicar mudanças. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'voce-cria-' + VERSION;
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting())); });
